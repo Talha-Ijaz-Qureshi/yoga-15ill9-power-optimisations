@@ -1,7 +1,7 @@
 # Lenovo Yoga Slim 7i 15ILL9 (Ultra 7 258V) Linux Power Optimisations
 
 ### intel-lpmd
-Primarily, the best gain in power efficency is achieved by tuning the [Intel LPMD](https://github.com/intel/intel-lpmd). Out of the box the default hardware profile doesn't seem to take any effect. LPMD is what allows lunar lake [or for that matter any P/E core intel] CPUs to shine in battery life as it pins low resource tasks to the LPE cores, keep the P cores idle for only bursts/high-resource sustained tasks.
+Primarily, the best gain in power efficency is achieved by tuning the [Intel LPMD](https://github.com/intel/intel-lpmd). Out of the box the default hardware profile doesn't seem to take any effect. LPMD is what allows lunar lake [or for that matter any P/E core intel] CPUs to shine in battery life as it pins low resource tasks to the LPE cores, keep the P cores idle until only bursts/high-resource sustained tasks.
 
 A custom hardware profile for LPMD is provided in this repo: `etc/intel_lpmd/intel_lpmd_config_F6_M189_T17.xml`. Follow the steps below to use it in LPMD
 
