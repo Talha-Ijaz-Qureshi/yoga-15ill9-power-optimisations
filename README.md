@@ -6,7 +6,7 @@ Primarily, the best gain in power efficency is achieved by tuning the Intel LPMD
 A custom hardware profile for LPMD is provided in this repo: `etc/intel_lpmd/intel_lpmd_config_F6_M189_T17.xml`. Follow the steps below to use it in LPMD
 
 ```bash
-git clone 
+git clone https://github.com/Talha-Ijaz-Qureshi/yoga-15ill9-power-optimisations
 sudo cp /etc/intel_lpmd/intel_lpmd_config_F6_M189.xml /etc/intel_lpmd/
 sudo systemctl restart intel_lpmd.service
 
