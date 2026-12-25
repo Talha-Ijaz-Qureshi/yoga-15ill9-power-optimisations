@@ -7,6 +7,7 @@ A custom hardware profile for LPMD is provided in this repo: `etc/intel_lpmd/int
 
 ```bash
 git clone https://github.com/Talha-Ijaz-Qureshi/yoga-15ill9-power-optimisations
+cd ~/yoga-15ill9-power-optimisations
 sudo cp /etc/intel_lpmd/intel_lpmd_config_F6_M189.xml /etc/intel_lpmd/
 sudo systemctl restart intel_lpmd.service
 
