@@ -9,9 +9,9 @@
 	<HfiLpmEnable>0</HfiLpmEnable>
 	<WLTHintEnable>1</WLTHintEnable>
 	<WLTHintPollEnable>1</WLTHintPollEnable>
-	<WLTHintNotificationDelay>128</WLTHintNotificationDelay>
-	<util_entry_threshold>30</util_entry_threshold>
-	<util_exit_threshold>95</util_exit_threshold>
+	<WLTHintNotificationDelay>256</WLTHintNotificationDelay>
+	<util_entry_threshold>35</util_entry_threshold>
+	<util_exit_threshold>87</util_exit_threshold>
 	<UseProcessCPUSet>0</UseProcessCPUSet>
 	<States>
 		<CPUFamily>6</CPUFamily>
@@ -54,7 +54,7 @@
 			<EPP>-1</EPP>
 			<EPB>-1</EPB>
 			<ITMTState>-1</ITMTState>
-			<ActiveCPUs>0-7</ActiveCPUs>
+			<ActiveCPUs>4-7</ActiveCPUs>
 			<MinPollInterval>1000</MinPollInterval>
 			<PollIntervalIncrement>500</PollIntervalIncrement>
 			<MaxPollInterval>2000</MaxPollInterval>
