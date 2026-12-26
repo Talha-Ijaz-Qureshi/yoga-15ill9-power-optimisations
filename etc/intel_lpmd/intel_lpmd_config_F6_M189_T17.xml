@@ -10,7 +10,7 @@
 	<WLTHintEnable>1</WLTHintEnable>
 	<WLTHintPollEnable>1</WLTHintPollEnable>
 	<WLTHintNotificationDelay>256</WLTHintNotificationDelay>
-	<util_entry_threshold>35</util_entry_threshold>
+	<util_entry_threshold>25</util_entry_threshold>
 	<util_exit_threshold>87</util_exit_threshold>
 	<UseProcessCPUSet>0</UseProcessCPUSet>
 	<States>
