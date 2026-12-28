@@ -65,3 +65,9 @@ EOF
 ```
 
 Configure gaze as normal, select NPU under inference execution provider under the UI or edit the `/etc/gaze/config.toml` file and restart the `gazed` service.
+
+### RCU kernel parameters
+
+Adding `rcu_nocbs=all` and `rcutree.enable_rcu_lazy=1` to your kernel parameters is another way of improving your power consumption, although not significantly. These parameters work to minimise CPU wake-ups. A CPU's idle governer (default governer is `menu`) tries to stay in the deepest c-state depending on the task, so naturally the more lower you can bring your CPU calls, the longer the CPU keeps its deep c-state residency. You can read up more about it [here.](https://discourse.ubuntu.com/t/fine-tuning-the-ubuntu-24-04-kernel-for-low-latency-throughput-and-power-efficiency/44834)
+
+Follow your distro's guide on how to add kernel boot parameters.
