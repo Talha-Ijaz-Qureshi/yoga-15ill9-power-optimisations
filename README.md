@@ -34,7 +34,7 @@ sudo sysctl -w kernel.sched_energy_aware=1
 
 ### NPU offload for IR facial-recognition
 
-In Linux, the NPU cannot be leveraged the way its typically used in Windows, or at least as easily and readily, even then its a glorified deadspace on the SoC. But possibly the only worthwhile and actually great use is offloading IR facial recognition to the NPU, it saves quite a bit of CPU spikes and works significantly quicker. Howdy does not support NPU, and gaze is significantly faster, has a bunch of featuers and _isn't a dead project_. Most newer kernels should have the NPU driver already loaded, so most of the work required to set it up is installing OpenVINO. To get it working in Gaze:
+In Linux, the NPU cannot be leveraged the way its typically used in Windows, or at least as easily and readily, even then its a glorified deadspace on the SoC. But possibly the only worthwhile and actually great use is offloading IR facial recognition to the NPU, it saves quite a bit of CPU spikes and works significantly quicker (and insanely efficient, while scanning it only consumes about 0.15-0.2w and lasts for a split second). Howdy does not support NPU, and gaze is significantly faster, has a bunch of featuers and _isn't a dead project_. Most newer kernels should have the NPU driver already loaded, so most of the work required to set it up is installing OpenVINO. To get it working in Gaze:
 
 Install `onnxruntime_openvino-*-manylinux_2_28_x86_64.whl` from [https://pypi.org/project/onnxruntime-openvino/#files](https://pypi.org/project/onnxruntime-openvino/#files).
 
